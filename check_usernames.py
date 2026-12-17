@@ -14,8 +14,7 @@
 #   --> True
 
 def check_username(username):
-    if any(username == username.isdigit() for i in username): 
-        # 5 <= len(username) <= 20 and 
+    if 5 <= len(username) <= 20 and [any(i.isdigit() for i in username) or all(i.lower() for i in username) or '_' in username]:  
         return True
     else:
         return False
